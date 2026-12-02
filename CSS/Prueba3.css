@@ -1,0 +1,54 @@
+#p1{
+    text-align: right;
+    font-style: italic;
+}
+#p2{
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+
+#p3{
+    font-family: Vernada;
+    font-size: 120%;
+}
+#p4{
+    font-weight: bold;
+    text-shadow: -4px 3px 3px green;
+}
+div{
+    display: inline-block;
+    height: 200px;
+    Width: 400px;
+    border-radius: 8px 8px 8px 8px;
+    position:relative;
+}
+#verdePistacho{
+    background-color: darkseagreen;
+}
+#azulClaro{
+    background-color: aquamarine;
+}
+#Rosa{
+    background-color: plum;
+}
+a{
+    color: white;
+    text-decoration: underline;
+}
+#Rojo{
+    background-color: brown;
+}
+#Azul{
+    background-color: blue;
+}
+#Verde{
+    background-color: green;
+}
+.pequeño{
+    height: 50px;
+    Width: 100px;
+    border-radius: 0px 0px 0px 0px;
+}
+.vertical{
+    display: block;
+}

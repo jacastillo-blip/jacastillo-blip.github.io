@@ -69,3 +69,14 @@
     top: 20px;
     left: 40px;
 }
+#divAbsolute{
+    background: green;
+    position: Absolute;
+    top: 30px;
+    left: 50px;
+}
+
+#divStatic{
+    background: yellow;
+    position:  static;
+}
