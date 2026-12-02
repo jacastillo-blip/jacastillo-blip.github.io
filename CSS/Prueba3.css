@@ -17,6 +17,7 @@
 }
 div{
     display: inline-block;
+    vertical-align: top;
     height: 200px;
     Width: 400px;
     border-radius: 8px 8px 8px 8px;
