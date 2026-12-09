@@ -1,0 +1,22 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-size: 70px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJxXZxc64NqVyK9tTb1MRKWXYDpb0Nh0rI0DvzDEksvA&s=10);
+}
+
+.contenedor{
+    border: 3px red solid;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.contenedor2{
+    border: 3px blue solid;
+    background-position: bottom;
+    background-repeat: repeat-x;
+}
+.contenedor3{
+    border: 3px green solid;
+    background-position: right;
+    background-repeat: repeat-y;
+}
